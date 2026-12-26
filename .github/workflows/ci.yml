@@ -1,0 +1,100 @@
+name: Verify Cursors & Assets
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify script encodings, line endings & ASCII (.bat)
+        shell: python
+        run: |
+          import pathlib, sys
+          ok = True
+          def check_crlf(path, raw):
+              crlf = raw.count(b"\r\n")
+              lf_only = raw.count(b"\n") - crlf
+              if lf_only > 0 or crlf == 0:
+                  print(f"FAIL: {path} must use CRLF (CRLF={crlf}, LF_only={lf_only})")
+                  return False
+              return True
+          for p in ["Install_Seed_Cursors.ps1", "Restore_Default_Cursors.ps1"]:
+              raw = pathlib.Path(p).read_bytes()
+              if not raw.startswith(b"\xef\xbb\xbf") or not check_crlf(p, raw):
+                  print(f"FAIL: {p} must be UTF-8 BOM + CRLF")
+                  ok = False
+              else:
+                  print(f"OK: {p} (UTF-8 BOM + CRLF)")
+          for p in ["Install.bat", "Restore_Default.bat"]:
+              raw = pathlib.Path(p).read_bytes()
+              if raw.startswith(b"\xef\xbb\xbf") or (not raw.isascii()) or not check_crlf(p, raw):
+                  print(f"FAIL: {p} must be pure ASCII, no BOM, CRLF")
+                  ok = False
+              else:
+                  print(f"OK: {p} (pure ASCII, no BOM, CRLF)")
+          inf_raw = pathlib.Path("Install.inf").read_bytes()
+          if inf_raw.startswith(b"\xef\xbb\xbf") or not check_crlf("Install.inf", inf_raw):
+              print("FAIL: Install.inf must be no-BOM CRLF")
+              ok = False
+          else:
+              print("OK: Install.inf (no BOM + CRLF)")
+          sys.exit(0 if ok else 1)
+
+      - name: Check PowerShell script syntax
+        shell: pwsh
+        run: |
+          $failed = $false
+          foreach ($f in @("Install_Seed_Cursors.ps1", "Restore_Default_Cursors.ps1")) {
+              $errors = $null
+              [System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path $f), [ref]$null, [ref]$errors) | Out-Null
+              if ($errors.Count -gt 0) {
+                  Write-Error "Syntax errors in ${f}: $($errors | Out-String)"
+                  $failed = $true
+              } else {
+                  Write-Host "OK: $f syntax valid"
+              }
+          }
+          if ($failed) { exit 1 }
+
+      - name: Verify all 108 .cur/.ani files via native Windows API
+        run: python build/verify_cursors.py
+
+      - name: Verify showcase & playground media exist
+        shell: python
+        run: |
+          import pathlib, sys
+          required = [
+              "docs/index.html",
+              "docs/social_preview.png",
+              "docs/preview_sheet.png",
+              "docs/preview_sheet_violet.png",
+              "docs/demo_normal_breathe.gif",
+              "docs/demo_working.gif",
+              "docs/demo_busy.gif",
+              "docs/demo_link.gif",
+              "docs/web_cursors/01_normal.png",
+              "docs/web_cursors/sizes/01_normal_mini.png",
+              "docs/web_cursors/sizes/01_normal_standard.png",
+              "docs/web_cursors/sizes/01_normal_large.png",
+              "docs/web_cursors_violet/01_normal.png",
+              "docs/web_cursors_violet/sizes/01_normal_mini.png",
+              "docs/web_cursors_violet/sizes/01_normal_standard.png",
+              "docs/web_cursors_violet/sizes/01_normal_large.png",
+          ]
+          missing = [r for r in required if not pathlib.Path(r).is_file()]
+          if missing:
+              print("MISSING ASSETS:", missing)
+              sys.exit(1)
+          print(f"OK: All {len(required)} required showcase assets exist.")

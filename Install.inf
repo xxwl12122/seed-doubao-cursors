@@ -1,0 +1,74 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%text%,%10%\%CUR_DIR%\%handwriting%,%10%\%CUR_DIR%\%unavailable%,%10%\%CUR_DIR%\%vert%,%10%\%CUR_DIR%\%horz%,%10%\%CUR_DIR%\%dgn1%,%10%\%CUR_DIR%\%dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%,%10%\%CUR_DIR%\%pin%,%10%\%CUR_DIR%\%person%"
+
+[Scheme.Cur]
+"01_normal.cur"
+"02_help.cur"
+"03_working.ani"
+"04_busy.ani"
+"05_precision.cur"
+"06_text.cur"
+"07_handwriting.cur"
+"08_unavailable.cur"
+"09_size_ns.cur"
+"10_size_we.cur"
+"11_size_nwse.cur"
+"12_size_nesw.cur"
+"13_move.cur"
+"14_alternate.cur"
+"15_link.ani"
+"16_pin.cur"
+"17_person.cur"
+
+[SourceDisksNames]
+1 = "Seed Doubao Cursors",,,cursors
+
+[SourceDisksFiles]
+01_normal.cur = 1
+02_help.cur = 1
+03_working.ani = 1
+04_busy.ani = 1
+05_precision.cur = 1
+06_text.cur = 1
+07_handwriting.cur = 1
+08_unavailable.cur = 1
+09_size_ns.cur = 1
+10_size_we.cur = 1
+11_size_nwse.cur = 1
+12_size_nesw.cur = 1
+13_move.cur = 1
+14_alternate.cur = 1
+15_link.ani = 1
+16_pin.cur = 1
+17_person.cur = 1
+
+[Strings]
+CUR_DIR      = "Cursors\SeedDoubao"
+SCHEME_NAME  = "Seed Doubao Cursors"
+pointer      = "01_normal.cur"
+help         = "02_help.cur"
+work         = "03_working.ani"
+busy         = "04_busy.ani"
+cross        = "05_precision.cur"
+text         = "06_text.cur"
+handwriting  = "07_handwriting.cur"
+unavailable  = "08_unavailable.cur"
+vert         = "09_size_ns.cur"
+horz         = "10_size_we.cur"
+dgn1         = "11_size_nwse.cur"
+dgn2         = "12_size_nesw.cur"
+move         = "13_move.cur"
+alternate    = "14_alternate.cur"
+link         = "15_link.ani"
+pin          = "16_pin.cur"
+person       = "17_person.cur"

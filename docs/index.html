@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark" data-palette="cyan">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seed Doubao Cursors v1.0.0 — 在线试玩 · Live Playground</title>
+  <meta name="description" content="豆包 Seed 娘 Windows 11/10 全 17 状态 4K 鼠标指针套装：晴空青紫 + 星夜紫霓双配色、三套尺寸、在线试玩与一键复制 CSS。" />
+  <meta property="og:title" content="Seed Doubao Cursors v1.0.0 — Live Playground" />
+  <meta property="og:description" content="Try all 18 Seed Doubao Cursors (Sky Cyan & Neon Violet, 3 size presets) right in your browser!" />
+  <meta property="og:image" content="https://xxwl12122.github.io/seed-doubao-cursors/social_preview.png" />
+  <meta property="og:url" content="https://xxwl12122.github.io/seed-doubao-cursors/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://xxwl12122.github.io/seed-doubao-cursors/social_preview.png" />
+  <link rel="icon" type="image/png" href="web_cursors/01_normal.png" />
+  <style>
+    :root {
+      --bg: #0f1436; --bg-grad: radial-gradient(circle at 18% 12%, rgba(78, 224, 255, 0.24), transparent 44%), radial-gradient(circle at 86% 24%, rgba(124, 88, 240, 0.22), transparent 40%), radial-gradient(circle at 50% 92%, rgba(58, 125, 255, 0.18), transparent 45%); --card: rgba(24, 30, 74, 0.88); --card-inner: #151a46; --border: rgba(102, 186, 255, 0.36); --border-strong: rgba(112, 232, 255, 0.80); --text: #f2f9ff; --muted: #b0c6ec; --gold: #72e6ff; --iris: linear-gradient(120deg, #5ce6ff, #3a7dff, #9c72ff); --shadow: 0 12px 34px rgba(4, 8, 28, 0.50); --accent-btn: linear-gradient(125deg, #2874e8, #704ce4);
+    }
+    html[data-palette="violet"][data-theme="dark"] {
+      --bg: #18113c; --bg-grad: radial-gradient(circle at 18% 12%, rgba(154, 118, 255, 0.26), transparent 44%), radial-gradient(circle at 85% 24%, rgba(88, 224, 255, 0.20), transparent 40%); --card: rgba(38, 26, 82, 0.88); --card-inner: #241856; --border: rgba(164, 134, 255, 0.38); --gold: #a6f0ff; --accent-btn: linear-gradient(125deg, #5838cc, #36a6f0);
+    }
+    html[data-theme="light"] {
+      --bg: #f1f7ff; --bg-grad: radial-gradient(circle at 16% 12%, rgba(124, 224, 255, 0.32), transparent 44%), radial-gradient(circle at 86% 20%, rgba(178, 152, 255, 0.24), transparent 42%); --card: rgba(255, 255, 255, 0.94); --card-inner: #e6f2ff; --border: rgba(52, 118, 212, 0.24); --border-strong: rgba(84, 72, 206, 0.58); --text: #162250; --muted: #4a5e92; --gold: #1c6cd6; --shadow: 0 12px 28px rgba(24, 48, 112, 0.10);
+    }
+    html[data-palette="violet"][data-theme="light"] {
+      --bg: #f5f1ff; --bg-grad: radial-gradient(circle at 16% 12%, rgba(178, 148, 255, 0.32), transparent 44%), radial-gradient(circle at 86% 20%, rgba(132, 224, 255, 0.28), transparent 42%); --card-inner: #ebe4fc; --border: rgba(98, 68, 202, 0.28); --border-strong: rgba(74, 48, 178, 0.62); --text: #221652; --muted: #58468e; --gold: #5434c6;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif; background-color: var(--bg); background-image: var(--bg-grad); background-attachment: fixed; color: var(--text); line-height: 1.5; min-height: 100vh; transition: background-color 0.2s, color 0.2s; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 28px 20px 72px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; padding: 26px 28px; border-radius: 20px; background: var(--card); border: 1px solid var(--border); box-shadow: var(--shadow); position: relative; overflow: hidden; }
+    header::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--iris); }
+    .hero-left { display: flex; align-items: center; gap: 18px; }
+    .hero-logo { width: 68px; height: 68px; border-radius: 16px; background: var(--card-inner); border: 2px solid var(--border-strong); display: grid; place-items: center; flex-shrink: 0; }
+    .hero-logo img { width: 52px; height: 52px; }
+    h1 { margin: 0; font-size: 26px; }
+    .ver { display: inline-block; margin-left: 8px; padding: 2px 10px; border-radius: 99px; font-size: 12px; font-weight: 700; vertical-align: middle; background: var(--iris); color: #1b1628; }
+    .subtitle { margin: 4px 0 0; font-size: 14px; color: var(--muted); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 11px; font-size: 13px; font-weight: 600; border: 1px solid var(--border); background: var(--card-inner); color: var(--text); text-decoration: none; transition: transform 0.12s, border-color 0.15s; }
+    .btn:hover { transform: translateY(-1px); border-color: var(--border-strong); }
+    .btn.primary { background: var(--accent-btn); border-color: rgba(255, 255, 255, 0.42); color: #fff; }
+    .btn.active { border-color: var(--gold); box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.18); }
+    h2 { margin: 34px 0 14px; font-size: 19px; display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+    h2 .hint { font-size: 13px; font-weight: 400; color: var(--muted); }
+    .mode-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; padding: 12px 16px; border-radius: 14px; background: var(--card); border: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+    .mode-bar strong { color: var(--text); }
+    .divider { width: 1px; height: 22px; background: var(--border); margin: 0 4px; }
+    .size-compare { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    @media (max-width: 900px) { .size-compare { grid-template-columns: 1fr; } }
+    .size-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px; box-shadow: var(--shadow); }
+    .size-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+    .size-title { font-size: 15px; font-weight: 700; }
+    .size-pill { font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 99px; background: var(--card-inner); border: 1px solid var(--border-strong); color: var(--gold); }
+    .size-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .size-tile { height: 82px; border-radius: 12px; background: var(--card-inner); border: 1px solid var(--border); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; transition: border-color 0.14s, transform 0.14s; }
+    .size-tile:hover { border-color: var(--gold); transform: translateY(-2px); }
+    .size-tile img { width: 48px; height: 48px; pointer-events: none; }
+    .size-tile span { font-size: 11px; color: var(--muted); }
+    .sandbox { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+    .panel { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px; box-shadow: var(--shadow); }
+    .panel h3 { margin: 0 0 8px; font-size: 15px; }
+    .panel p { margin: 0 0 12px; font-size: 12.5px; color: var(--muted); }
+    .span-6 { grid-column: span 6; }
+    @media (max-width: 900px) { .span-6 { grid-column: span 12; } }
+    textarea.code-box { width: 100%; height: 168px; resize: none; border-radius: 12px; padding: 12px 14px; border: 1px solid var(--border); background: var(--card-inner); color: var(--text); font-family: "Cascadia Code", "Consolas", monospace; font-size: 13px; line-height: 1.55; outline: none; }
+    .doodle-wrap { position: relative; }
+    canvas#doodle { width: 100%; height: 168px; display: block; border-radius: 12px; border: 1px solid var(--border); background: var(--card-inner); touch-action: none; }
+    .mini-clear { position: absolute; top: 8px; right: 8px; padding: 4px 10px; font-size: 11px; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); }
+    .demo-btns { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .chip { padding: 10px 14px; border-radius: 11px; border: 1px solid var(--border); background: var(--card-inner); color: var(--text); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 7px; user-select: none; text-decoration: none; }
+    .chip.disabled-chip { opacity: 0.82; border-style: dashed; border-color: #ef5a6e; color: #ffa6b2; }
+    html[data-theme="light"] .chip.disabled-chip { color: #b42236; }
+    .resize-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .rz-cell { height: 52px; border-radius: 10px; border: 1px dashed var(--border); background: var(--card-inner); display: grid; place-items: center; font-size: 12px; font-weight: 600; color: var(--muted); user-select: none; }
+    .rz-cell:hover { border-color: var(--gold); color: var(--text); }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 14px; }
+    .cur-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 13px; text-align: center; box-shadow: var(--shadow); transition: transform 0.14s, border-color 0.14s; user-select: none; display: flex; flex-direction: column; }
+    .cur-card:hover { transform: translateY(-3px); border-color: var(--border-strong); }
+    .cur-stage { height: 82px; border-radius: 12px; background: var(--card-inner); border: 1px solid var(--border); display: grid; place-items: center; margin-bottom: 10px; position: relative; }
+    .cur-stage img { width: 52px; height: 52px; pointer-events: none; }
+    .badge { position: absolute; top: 6px; right: 6px; padding: 1px 6px; border-radius: 6px; font-size: 10px; font-weight: 700; color: #fff; background: #525672; }
+    .badge.ani { background: var(--accent-btn); }
+    .cur-cn { font-size: 14px; font-weight: 700; }
+    .cur-en { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
+    .cur-meta { font-size: 10.5px; color: var(--gold); margin: 3px 0 9px; font-family: "Consolas", monospace; }
+    .copy-btn { margin-top: auto; width: 100%; padding: 6px 8px; border-radius: 9px; border: 1px solid var(--border); background: var(--card-inner); color: var(--text); font-size: 11.5px; font-weight: 600; transition: all 0.14s; }
+    .copy-btn:hover { border-color: var(--gold); color: var(--gold); }
+    .copy-btn.copied { background: rgba(68, 204, 136, 0.18); border-color: #44cc88; color: #6ef0ae; }
+    #toast { position: fixed; left: 50%; bottom: 26px; transform: translateX(-50%) translateY(20px); padding: 10px 18px; border-radius: 12px; font-size: 13px; font-weight: 600; background: #1c182c; color: #fff; border: 1px solid var(--border-strong); box-shadow: 0 12px 30px rgba(0,0,0,0.45); opacity: 0; pointer-events: none; transition: all 0.22s ease; max-width: 92vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; z-index: 999; }
+    #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    footer { margin-top: 46px; text-align: center; font-size: 13px; color: var(--muted); }
+    footer a { color: var(--gold); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="hero-left">
+        <div class="hero-logo"><img id="heroLogo" src="web_cursors/01_normal.png" alt="Seed Doubao Cursors" /></div>
+        <div>
+          <h1>🫧 Seed Doubao Cursors <span class="ver">v1.0.0</span></h1>
+          <p class="subtitle">晴空青紫 &amp; 星夜紫霓双配色 · 全 17 状态 4K 鼠标指针 · 在线试玩 / 三尺寸对比 / 一键复制 CSS</p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <button class="btn" id="themeBtn" type="button">☀️ 切换浅色</button>
+        <a class="btn" href="https://github.com/xxwl12122/seed-doubao-cursors" target="_blank" rel="noopener">⭐ GitHub 仓库</a>
+        <a class="btn primary" href="https://github.com/xxwl12122/seed-doubao-cursors/releases/latest" target="_blank" rel="noopener">⬇ 下载 v1.0.0</a>
+      </div>
+    </header>
+
+    <div class="mode-bar">
+      <strong>🎨 配色：</strong>
+      <button class="btn active" id="pal1" type="button">🫧 晴空青紫</button>
+      <button class="btn" id="pal2" type="button">💜 星夜紫霓</button>
+      <div class="divider"></div>
+      <strong>🖱️ 主指针：</strong>
+      <button class="btn active" id="modeStatic" type="button">静态常规</button>
+      <button class="btn" id="modeBreathe" type="button">✨ 呼吸动态</button>
+      <button class="btn" id="modeSys" type="button">默认</button>
+      <span id="statusText" style="margin-left:auto;font-size:12px;">当前：晴空青紫 · 静态主指针</span>
+    </div>
+
+    <h2>📏 三套尺寸同屏对比 <span class="hint">（悬停任意小格即可感受真实尺寸指针）</span></h2>
+    <div class="size-compare" id="sizeCompare"></div>
+
+    <h2>🧪 交互体验区 <span class="hint">（把鼠标移到不同控件上试试手感）</span></h2>
+    <div class="sandbox">
+      <div class="panel span-6">
+        <h3>📝 文本选择 (<code>06_text.cur</code>) — 纤细棱芯不挡标点</h3>
+        <p>试着把光标插在括号、分号或引号之间感受一下视野。</p>
+        <textarea class="code-box" spellcheck="false" data-cursor="06_text">const seed = {
+  themes: ["Sky Cyan", "Neon Violet"],
+  sizes: { mini: 0.68, standard: 0.78, large: 0.95 },
+  motifs: ["doubao o-ring", "seed star", "cyber ribbon"],
+  license: "CC BY-NC-SA 4.0",
+  ready: true
+};</textarea>
+      </div>
+      <div class="panel span-6">
+        <h3>✒️ 手写钢笔 (<code>07_handwriting.cur</code>) — 按住涂鸦</h3>
+        <p>笔尖热点锚定在左下，画一条专属轨迹试试手感吧。</p>
+        <div class="doodle-wrap">
+          <canvas id="doodle" width="520" height="168" data-cursor="07_handwriting"></canvas>
+          <button class="mini-clear" id="clearCanvas" type="button" data-cursor="15_link">清空画布</button>
+        </div>
+      </div>
+      <div class="panel span-6">
+        <h3>🖱️ 状态按钮与链接体验</h3>
+        <p>悬停体验动态链接、帮助问号、主题禁行、定位与联系人。</p>
+        <div class="demo-btns">
+          <a class="chip" href="#gallery" data-cursor="15_link">🔗 链接选择 (动态)</a>
+          <div class="chip" data-cursor="02_help">❓ 帮助选择</div>
+          <div class="chip disabled-chip" data-cursor="08_unavailable">⊘ 不可用状态</div>
+          <div class="chip" data-cursor="16_pin">📍 位置选择</div>
+          <div class="chip" data-cursor="17_person">🫧 个人选择</div>
+          <div class="chip" data-cursor="03_working">⚙️ 后台运行 (动态)</div>
+          <div class="chip" data-cursor="04_busy">💫 忙/加载 (动态)</div>
+        </div>
+      </div>
+      <div class="panel span-6">
+        <h3>📐 缩放、移动、准星与候选</h3>
+        <p>悬停每个格子体验精确的中心或顶部热点。</p>
+        <div class="resize-grid">
+          <div class="rz-cell" data-cursor="09_size_ns">↕ 垂直缩放</div>
+          <div class="rz-cell" data-cursor="10_size_we">↔ 水平缩放</div>
+          <div class="rz-cell" data-cursor="13_move">✛ 四向移动</div>
+          <div class="rz-cell" data-cursor="11_size_nwse">⤡ 对角线 NW-SE</div>
+          <div class="rz-cell" data-cursor="12_size_nesw">⤢ 对角线 NE-SW</div>
+          <div class="rz-cell" data-cursor="05_precision">⌖ 十字准星</div>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="gallery">🎨 全 18 枚指针图鉴 <span class="hint">（悬停预览真实指针，点击按钮一键复制 CSS <code>cursor</code> 代码）</span></h2>
+    <div class="gallery" id="galleryGrid"></div>
+
+    <footer>
+      Seed Doubao Cursors v1.0.0 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>（非商业二创）· Made with 🫧 for Windows 11 / 10<br/>
+      原设：<a href="https://space.bilibili.com/4168597" target="_blank" rel="noopener">ZipZipPipe（胖次狐）</a> · 参考设定图集：<a href="https://github.com/lmy414/ai-chan-sheets" target="_blank" rel="noopener">lmy414/ai-chan-sheets</a> ·
+      <a href="https://github.com/xxwl12122/seed-doubao-cursors" target="_blank" rel="noopener">GitHub Repo</a>
+    </footer>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const PAGES_BASE = "https://xxwl12122.github.io/seed-doubao-cursors/";
+    const CURSORS = [
+      { id: "01_normal", cn: "常规选择", en: "Normal Select", type: "cur", hx: 3, hy: 3 },
+      { id: "01_normal_breathe", cn: "呼吸常规 (彩蛋)", en: "Normal Breathe", type: "ani", hx: 3, hy: 3, frames: 8, rates: [1500, 75, 75, 75, 75, 75, 75, 75] },
+      { id: "02_help", cn: "帮助选择", en: "Help Select", type: "cur", hx: 3, hy: 3 },
+      { id: "03_working", cn: "后台运行", en: "Working in BG", type: "ani", hx: 3, hy: 3, frames: 12, interval: 67 },
+      { id: "04_busy", cn: "忙 / 加载中", en: "Busy / Wait", type: "ani", hx: 24, hy: 24, frames: 16, interval: 67 },
+      { id: "05_precision", cn: "精确选择", en: "Precision", type: "cur", hx: 24, hy: 24 },
+      { id: "06_text", cn: "文本选择", en: "Text Select", type: "cur", hx: 24, hy: 24 },
+      { id: "07_handwriting", cn: "手写", en: "Handwriting", type: "cur", hx: 5, hy: 44 },
+      { id: "08_unavailable", cn: "不可用", en: "Unavailable", type: "cur", hx: 24, hy: 24 },
+      { id: "09_size_ns", cn: "垂直调整", en: "Resize N-S", type: "cur", hx: 24, hy: 24 },
+      { id: "10_size_we", cn: "水平调整", en: "Resize W-E", type: "cur", hx: 24, hy: 24 },
+      { id: "11_size_nwse", cn: "沿对角线 1", en: "Resize NW-SE", type: "cur", hx: 24, hy: 24 },
+      { id: "12_size_nesw", cn: "沿对角线 2", en: "Resize NE-SW", type: "cur", hx: 24, hy: 24 },
+      { id: "13_move", cn: "移动", en: "Move", type: "cur", hx: 24, hy: 24 },
+      { id: "14_alternate", cn: "候选选择", en: "Alternate", type: "cur", hx: 24, hy: 3 },
+      { id: "15_link", cn: "链接选择", en: "Link Select", type: "ani", hx: 12, hy: 3, frames: 10, interval: 83 },
+      { id: "16_pin", cn: "位置选择", en: "Location / Pin", type: "cur", hx: 12, hy: 3 },
+      { id: "17_person", cn: "个人选择", en: "Person Select", type: "cur", hx: 12, hy: 3 },
+    ];
+    const byId = Object.fromEntries(CURSORS.map(c => [c.id, c]));
+    const SIZE_PRESETS = [
+      { key: "mini", name: "迷你 Mini", pill: "0.68x", items: [{ stem: "01_normal", label: "常规", hx: 3, hy: 3 }, { stem: "04_busy", label: "加载", hx: 24, hy: 24 }, { stem: "15_link", label: "链接", hx: 12, hy: 3 }] },
+      { key: "standard", name: "标准 Standard", pill: "0.78x · 推荐", items: [{ stem: "01_normal", label: "常规", hx: 3, hy: 3 }, { stem: "04_busy", label: "加载", hx: 24, hy: 24 }, { stem: "15_link", label: "链接", hx: 12, hy: 3 }] },
+      { key: "large", name: "萌系大号 Large", pill: "0.95x", items: [{ stem: "01_normal", label: "常规", hx: 3, hy: 3 }, { stem: "04_busy", label: "加载", hx: 24, hy: 24 }, { stem: "15_link", label: "链接", hx: 12, hy: 3 }] },
+    ];
+    let currentPalette = "cyan", globalMode = "static", hoveredCursorId = null;
+    const aniState = {}, cardImgs = {};
+    const dirFor = (pal = currentPalette) => pal === "violet" ? "web_cursors_violet" : "web_cursors";
+    const frameUrl = (c, idx = 0, pal = currentPalette) => c.type === "ani" ? `${dirFor(pal)}/${c.id}_f${String(idx).padStart(2, "0")}.png` : `${dirFor(pal)}/${c.id}.png`;
+    ["cyan", "violet"].forEach(pal => CURSORS.forEach(c => { for (let i = 0; i < (c.type === "ani" ? c.frames : 1); i++) { new Image().src = frameUrl(c, i, pal); } }));
+
+    let toastTimer = null;
+    function showToast(msg) { const t = document.getElementById("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 2300); }
+    async function copyCss(c, btn) {
+      const f = c.type === "ani" ? `${dirFor()}/${c.id}_f00.png` : `${dirFor()}/${c.id}.png`;
+      const css = `cursor: url("${PAGES_BASE}${f}") ${c.hx} ${c.hy}, auto;`;
+      try { await navigator.clipboard.writeText(css); } catch { const ta = document.createElement("textarea"); ta.value = css; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); document.body.removeChild(ta); }
+      btn.textContent = "✓ 已复制 CSS"; btn.classList.add("copied"); showToast(`已复制：${css}`);
+      setTimeout(() => { btn.textContent = "📋 复制 CSS"; btn.classList.remove("copied"); }, 1500);
+    }
+
+    const sizeCompareEl = document.getElementById("sizeCompare");
+    function renderSizeCompare() {
+      sizeCompareEl.innerHTML = "";
+      SIZE_PRESETS.forEach(sp => {
+        const card = document.createElement("div"); card.className = "size-card";
+        card.innerHTML = `<div class="size-head"><span class="size-title">${sp.name}</span><span class="size-pill">${sp.pill}</span></div><div class="size-row">${sp.items.map(it => {
+          const src = `${dirFor()}/sizes/${it.stem}_${sp.key}.png`;
+          return `<div class="size-tile" style="cursor:url('${src}') ${it.hx} ${it.hy}, auto"><img src="${src}" alt="${it.label}"/><span>${it.label}</span></div>`;
+        }).join("")}</div>`;
+        sizeCompareEl.appendChild(card);
+      });
+    }
+    renderSizeCompare();
+
+    const grid = document.getElementById("galleryGrid");
+    CURSORS.forEach(c => {
+      const card = document.createElement("div"); card.className = "cur-card"; card.dataset.cursor = c.id;
+      card.innerHTML = `<div class="cur-stage"><span class="badge ${c.type === "ani" ? "ani" : ""}">${c.type.toUpperCase()}</span><img src="${frameUrl(c, 0)}" alt="${c.en}"/></div><div class="cur-cn">${c.cn}</div><div class="cur-en">${c.en}</div><div class="cur-meta">${c.id}.${c.type}</div><button type="button" class="copy-btn">📋 复制 CSS</button>`;
+      cardImgs[c.id] = card.querySelector("img");
+      const btn = card.querySelector(".copy-btn"); btn.addEventListener("click", e => { e.stopPropagation(); copyCss(c, btn); });
+      grid.appendChild(card);
+    });
+
+    const applyCursor = (el, c, idx = 0) => { el.style.cursor = c ? `url("${frameUrl(c, idx)}") ${c.hx} ${c.hy}, auto` : ""; };
+    const updateStatus = () => {
+      const pName = currentPalette === "violet" ? "星夜紫霓" : "晴空青紫";
+      const mName = globalMode === "sys" ? "浏览器默认" : (globalMode === "breathe" ? "呼吸动态主指针" : "静态主指针");
+      document.getElementById("statusText").textContent = `当前：${pName} · ${mName}`;
+    };
+    const updateGlobal = () => {
+      if (globalMode === "sys") document.body.style.cursor = "";
+      else if (globalMode === "static") applyCursor(document.body, byId["01_normal"], 0);
+      else applyCursor(document.body, byId["01_normal_breathe"], aniState["01_normal_breathe"]?.idx || 0);
+    };
+    const updateAll = () => {
+      document.documentElement.setAttribute("data-palette", currentPalette);
+      document.getElementById("heroLogo").src = `${dirFor()}/01_normal.png`;
+      CURSORS.forEach(c => { if (cardImgs[c.id]) cardImgs[c.id].src = frameUrl(c, aniState[c.id]?.idx || 0); });
+      document.querySelectorAll("[data-cursor]").forEach(el => { const c = byId[el.dataset.cursor]; if (c) applyCursor(el, c, aniState[c.id]?.idx || 0); });
+      renderSizeCompare(); updateGlobal(); updateStatus();
+    };
+    CURSORS.filter(c => c.type === "ani").forEach(c => {
+      aniState[c.id] = { idx: 0 };
+      const tick = () => {
+        const st = aniState[c.id];
+        if (cardImgs[c.id]) cardImgs[c.id].src = frameUrl(c, st.idx);
+        if (hoveredCursorId === c.id) document.querySelectorAll(`[data-cursor="${c.id}"]:hover`).forEach(el => applyCursor(el, c, st.idx));
+        if (c.id === "01_normal_breathe" && globalMode === "breathe") applyCursor(document.body, c, st.idx);
+        const wait = c.rates ? c.rates[st.idx] : c.interval;
+        st.idx = (st.idx + 1) % c.frames;
+        setTimeout(tick, wait);
+      };
+      tick();
+    });
+    document.querySelectorAll("[data-cursor]").forEach(el => {
+      const id = el.dataset.cursor, c = byId[id]; if (!c) return;
+      applyCursor(el, c, 0);
+      el.addEventListener("mouseenter", () => { hoveredCursorId = id; applyCursor(el, c, aniState[id]?.idx || 0); });
+      el.addEventListener("mouseleave", () => { if (hoveredCursorId === id) hoveredCursorId = null; });
+    });
+
+    pal1.addEventListener("click", () => { currentPalette = "cyan"; pal1.classList.add("active"); pal2.classList.remove("active"); updateAll(); });
+    pal2.addEventListener("click", () => { currentPalette = "violet"; pal2.classList.add("active"); pal1.classList.remove("active"); updateAll(); });
+    const setMode = m => { globalMode = m; [modeStatic, modeBreathe, modeSys].forEach(b => b.classList.remove("active")); ({ static: modeStatic, breathe: modeBreathe, sys: modeSys })[m].classList.add("active"); updateGlobal(); updateStatus(); };
+    modeStatic.addEventListener("click", () => setMode("static")); modeBreathe.addEventListener("click", () => setMode("breathe")); modeSys.addEventListener("click", () => setMode("sys"));
+    themeBtn.addEventListener("click", () => { const h = document.documentElement, n = h.getAttribute("data-theme") === "dark" ? "light" : "dark"; h.setAttribute("data-theme", n); themeBtn.textContent = n === "dark" ? "☀️ 切换浅色" : "🌙 切换深色"; });
+    updateGlobal();
+
+    const canvas = document.getElementById("doodle"), ctx = canvas.getContext("2d"); let drawing = false, hue = 208;
+    const pos = e => { const r = canvas.getBoundingClientRect(); return { x: (e.clientX - r.left) * canvas.width / r.width, y: (e.clientY - r.top) * canvas.height / r.height }; };
+    canvas.addEventListener("pointerdown", e => { drawing = true; const p = pos(e); ctx.beginPath(); ctx.moveTo(p.x, p.y); canvas.setPointerCapture(e.pointerId); });
+    canvas.addEventListener("pointermove", e => { if (!drawing) return; const p = pos(e); hue = (hue + 2.5) % 360; ctx.strokeStyle = `hsl(${208 + Math.sin(hue * Math.PI / 180) * 28}, 88%, 72%)`; ctx.lineWidth = 3.2; ctx.lineCap = "round"; ctx.lineTo(p.x, p.y); ctx.stroke(); ctx.beginPath(); ctx.moveTo(p.x, p.y); });
+    const stop = () => { drawing = false; ctx.beginPath(); }; canvas.addEventListener("pointerup", stop); canvas.addEventListener("pointercancel", stop);
+    clearCanvas.addEventListener("click", () => ctx.clearRect(0, 0, canvas.width, canvas.height));
+  </script>
+</body>
+</html>

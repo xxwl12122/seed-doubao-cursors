@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/_tmp_*/
+build/cprof*/
+build/frames_before/
+build/frames_preview/
+build/frames_preview_seafoam/
+build/assets/*_check.png
+build/assets/chibi_sheet_raw.png
+*.zip
+SHA256SUMS.txt
