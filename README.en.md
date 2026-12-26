@@ -24,10 +24,10 @@
 <br/>
 
 <!-- AI-CHAN-FAMILY-BANNER-START -->
-### 🌟 AI-Chan 15-Character Cursor Collection
-> Part of the **15-character AI-Chan 4K cursor collection (1,620 verified cursors)** · Browse the other 14 characters in the collection table below or on [GitHub Profile](https://github.com/xxwl12122)
+### 🌟 AI-Chan 18-Pack Cursor Collection (15 Characters + 3 Special Skins)
+> Part of the **18-pack AI-Chan 4K cursor collection (1,944 verified cursors)** · Browse the other 17 packs in the collection table below or on [GitHub Profile](https://github.com/xxwl12122)
 
-![AI-Chan 15-Character Cursor Collection](docs/family.png)
+![AI-Chan 18-Pack Cursor Collection](docs/family.png)
 <!-- AI-CHAN-FAMILY-BANNER-END -->
 
 <br/>
@@ -84,11 +84,11 @@ Licensed under **[CC BY-NC-SA 4.0](./LICENSE)**. Non-commercial use only; attrib
 <!-- AI-CHAN-COLLECTION-START -->
 ---
 
-## 🌟 AI-Chan Cursor Collection (15 Characters)
+## 🌟 AI-Chan Cursor Collection (18 Packs · 15 Characters + 3 Skins)
 
-> All 15 packs include **all 17 Windows 11/10 cursor states**, **2 themes × 3 sizes (108 verified 4K `.cur`/`.ani` files each — 1,620 total)**, and **interactive GitHub Pages playgrounds**. Original character artists and license statuses are credited individually; see each repo's `LICENSE` for exact scope.
+> All 18 packs include **all 17 Windows 11/10 cursor states**, **2 themes × 3 sizes (108 verified 4K `.cur`/`.ani` files each — 1,944 total)**, and **interactive GitHub Pages playgrounds**. Original character artists and license statuses are credited individually; see each repo's `LICENSE` for exact scope.
 
-| Character & Motif | Themes | Original Artist | GitHub | Playground | Release |
+| Character / Skin & Motif | Themes | Original Artist | GitHub | Playground | Release |
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | 🐱 Gemini-chan · Starlight Catgirl | Starlight Navy / Sakura Pink | ZipZipPipe | [GitHub](https://github.com/xxwl12122/gemini-neko-cursors) | [Try Online](https://xxwl12122.github.io/gemini-neko-cursors/) | [Latest ZIP](https://github.com/xxwl12122/gemini-neko-cursors/releases/latest) |
 | 🐳 DeepSeek-chan · Whale Maid | Deep Ocean / Seafoam Pearl | ZipZipPipe | [GitHub](https://github.com/xxwl12122/deepseek-whale-cursors) | [Try Online](https://xxwl12122.github.io/deepseek-whale-cursors/) | [Latest ZIP](https://github.com/xxwl12122/deepseek-whale-cursors/releases/latest) |
@@ -105,4 +105,7 @@ Licensed under **[CC BY-NC-SA 4.0](./LICENSE)**. Non-commercial use only; attrib
 | 🧊 ERNIE-chan · Azure Cube | Azure Cube / Ivory Ribbon | ZipZipPipe | [GitHub](https://github.com/xxwl12122/ernie-cube-cursors) | [Try Online](https://xxwl12122.github.io/ernie-cube-cursors/) | [Latest ZIP](https://github.com/xxwl12122/ernie-cube-cursors/releases/latest) |
 | 🐱 LongCat-chan · Neon Neko | Citron Volt / Neon Tech | @甶丶 | [GitHub](https://github.com/xxwl12122/longcat-neko-cursors) | [Try Online](https://xxwl12122.github.io/longcat-neko-cursors/) | [Latest ZIP](https://github.com/xxwl12122/longcat-neko-cursors/releases/latest) |
 | 🥖 Mistral-chan · Baguette Cat | Ember Baguette / Cream Royale | ZipZipPipe | [GitHub](https://github.com/xxwl12122/mistral-baguette-cursors) | [Try Online](https://xxwl12122.github.io/mistral-baguette-cursors/) | [Latest ZIP](https://github.com/xxwl12122/mistral-baguette-cursors/releases/latest) |
+| ⚡ MiMo-chan · Techwear Bunny | Techwear Orange / Arctic Mecha | @甶丶 | [GitHub](https://github.com/xxwl12122/mimo-techwear-cursors) | [Try Online](https://xxwl12122.github.io/mimo-techwear-cursors/) | [Latest ZIP](https://github.com/xxwl12122/mimo-techwear-cursors/releases/latest) |
+| 🐙 MiniMax-chan · Octopus Trench | Coral Octopus / Slate Press | unknown | [GitHub](https://github.com/xxwl12122/minimax-octopus-cursors) | [Try Online](https://xxwl12122.github.io/minimax-octopus-cursors/) | [Latest ZIP](https://github.com/xxwl12122/minimax-octopus-cursors/releases/latest) |
+| ❄️ DeepSeek-chan · Winter Whale | Winter Navy / Snowy Fluff | unknown | [GitHub](https://github.com/xxwl12122/deepseek-winter-cursors) | [Try Online](https://xxwl12122.github.io/deepseek-winter-cursors/) | [Latest ZIP](https://github.com/xxwl12122/deepseek-winter-cursors/releases/latest) |
 <!-- AI-CHAN-COLLECTION-END -->

@@ -24,10 +24,10 @@
 <br/>
 
 <!-- AI-CHAN-FAMILY-BANNER-START -->
-### 🌟 AI 娘鼠标指针 15 角色全家桶合集
-> 本仓库为 **15 角色 AI 娘 4K 鼠标指针全家桶（共 1,620 枚）** 之一 · 点击下方导航表或 [GitHub 主页](https://github.com/xxwl12122) 浏览其余 14 位角色
+### 🌟 AI 娘鼠标指针 18 套全家桶合集（15 角色 + 3 限定皮肤）
+> 本仓库为 **18 套 AI 娘 4K 鼠标指针全家桶（共 1,944 枚）** 之一 · 点击下方导航表或 [GitHub 主页](https://github.com/xxwl12122) 浏览其余 17 套
 
-![AI 娘鼠标指针 15 角色全家桶合集](docs/family.png)
+![AI 娘鼠标指针 18 套全家桶合集](docs/family.png)
 <!-- AI-CHAN-FAMILY-BANNER-END -->
 
 <br/>
@@ -123,11 +123,11 @@ python build/verify_cursors.py
 <!-- AI-CHAN-COLLECTION-START -->
 ---
 
-## 🌟 AI 娘指针 15 角色全家桶导航
+## 🌟 AI 娘指针 18 套全家桶导航（15 角色 + 3 限定皮肤）
 
-> 全系列 15 套均适配 **Windows 11 / 10 全 17 状态**、**双配色 × 三尺寸（每套 108 个已校验 4K `.cur`/`.ani`，共 1,620 枚）** 与 **GitHub Pages 在线试玩**；各角色原始立绘作者与授权状态单独标注，详情见各仓库 `LICENSE`。
+> 全系列 18 套均适配 **Windows 11 / 10 全 17 状态**、**双配色 × 三尺寸（每套 108 个已校验 4K `.cur`/`.ani`，共 1,944 枚）** 与 **GitHub Pages 在线试玩**；各套原始立绘作者与授权状态单独标注，详情见各仓库 `LICENSE`。
 
-| 角色与主题 | 双配色方案 | 原设作者 | 仓库地址 | 在线试玩 | 下载 Release |
+| 角色 / 皮肤与主题 | 双配色方案 | 原设作者 | 仓库地址 | 在线试玩 | 下载 Release |
 | :--- | :--- | :---: | :---: | :---: | :---: |
 | 🐱 Gemini 娘 · 四角星猫耳 | 深蓝星穹 / 粉白樱星 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/gemini-neko-cursors) | [在线试玩](https://xxwl12122.github.io/gemini-neko-cursors/) | [下载 ZIP](https://github.com/xxwl12122/gemini-neko-cursors/releases/latest) |
 | 🐳 DeepSeek 娘 · 鲸鱼女仆 | 深海鲸蓝 / 浪花白蓝 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/deepseek-whale-cursors) | [在线试玩](https://xxwl12122.github.io/deepseek-whale-cursors/) | [下载 ZIP](https://github.com/xxwl12122/deepseek-whale-cursors/releases/latest) |
@@ -144,4 +144,7 @@ python build/verify_cursors.py
 | 🧊 文心一言娘 ERNIE · 蓝光魔方 | 苍蓝魔方 / 晴白蓝带 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/ernie-cube-cursors) | [在线试玩](https://xxwl12122.github.io/ernie-cube-cursors/) | [下载 ZIP](https://github.com/xxwl12122/ernie-cube-cursors/releases/latest) |
 | 🐱 LongCat 娘 · 现代外套 | 柠黄电光 / 暗夜霓绿 | @甶丶 | [GitHub](https://github.com/xxwl12122/longcat-neko-cursors) | [在线试玩](https://xxwl12122.github.io/longcat-neko-cursors/) | [下载 ZIP](https://github.com/xxwl12122/longcat-neko-cursors/releases/latest) |
 | 🥖 Mistral 娘 · 法棍猫猫 | 炽橙法棍 / 奶油金猫 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/mistral-baguette-cursors) | [在线试玩](https://xxwl12122.github.io/mistral-baguette-cursors/) | [下载 ZIP](https://github.com/xxwl12122/mistral-baguette-cursors/releases/latest) |
+| ⚡ MiMo 兔娘 · 机能外套 | 机能橙黑 / 霜白机甲 | @甶丶 | [GitHub](https://github.com/xxwl12122/mimo-techwear-cursors) | [在线试玩](https://xxwl12122.github.io/mimo-techwear-cursors/) | [下载 ZIP](https://github.com/xxwl12122/mimo-techwear-cursors/releases/latest) |
+| 🐙 MiniMax 娘 · 章鱼风衣 | 珊瑚章鱼 / 灰蓝暗访 | 未标注 (unknown) | [GitHub](https://github.com/xxwl12122/minimax-octopus-cursors) | [在线试玩](https://xxwl12122.github.io/minimax-octopus-cursors/) | [下载 ZIP](https://github.com/xxwl12122/minimax-octopus-cursors/releases/latest) |
+| ❄️ DeepSeek 娘 · 冬装小肥鱼 | 冬夜藏青 / 雪绒冰蓝 | 未标注 (unknown) | [GitHub](https://github.com/xxwl12122/deepseek-winter-cursors) | [在线试玩](https://xxwl12122.github.io/deepseek-winter-cursors/) | [下载 ZIP](https://github.com/xxwl12122/deepseek-winter-cursors/releases/latest) |
 <!-- AI-CHAN-COLLECTION-END -->
