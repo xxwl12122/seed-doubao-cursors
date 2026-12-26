@@ -114,9 +114,9 @@ python build/verify_cursors.py
 <!-- AI-CHAN-COLLECTION-START -->
 ---
 
-## 🌟 AI 娘指针 12 角色全家桶导航
+## 🌟 AI 娘指针 15 角色全家桶导航
 
-> 全系列 12 套均适配 **Windows 11 / 10 全 17 状态**、**双配色 × 三尺寸（每套 108 个已校验 4K `.cur`/`.ani`，共 1,296 枚）** 与 **GitHub Pages 在线试玩**；各角色原始立绘作者单独标注，详情见各仓库 `LICENSE`。
+> 全系列 15 套均适配 **Windows 11 / 10 全 17 状态**、**双配色 × 三尺寸（每套 108 个已校验 4K `.cur`/`.ani`，共 1,620 枚）** 与 **GitHub Pages 在线试玩**；各角色原始立绘作者与授权状态单独标注，详情见各仓库 `LICENSE`。
 
 | 角色与主题 | 双配色方案 | 原设作者 | 仓库地址 | 在线试玩 | 下载 Release |
 | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -132,4 +132,7 @@ python build/verify_cursors.py
 | 🦊 智谱 GLM 娘 · 阔耳狐娘 | 墨狐银徽 / 霜白狐羽 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/glm-fox-cursors) | [在线试玩](https://xxwl12122.github.io/glm-fox-cursors/) | [下载 ZIP](https://github.com/xxwl12122/glm-fox-cursors/releases/latest) |
 | 〰️ MiniMax 娘 · 科幻导播 | 莓红声波 / 机能暗黑 | @甶丶 | [GitHub](https://github.com/xxwl12122/minimax-wave-cursors) | [在线试玩](https://xxwl12122.github.io/minimax-wave-cursors/) | [下载 ZIP](https://github.com/xxwl12122/minimax-wave-cursors/releases/latest) |
 | 🦉 Muse 娘 · 雪鸮居家形态 | 奶白雪鸮 / 夜鸮灯影 | 未标注 (unknown) | [GitHub](https://github.com/xxwl12122/muse-owl-cursors) | [在线试玩](https://xxwl12122.github.io/muse-owl-cursors/) | [下载 ZIP](https://github.com/xxwl12122/muse-owl-cursors/releases/latest) |
+| 🧊 文心一言娘 ERNIE · 蓝光魔方 | 苍蓝魔方 / 晴白蓝带 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/ernie-cube-cursors) | [在线试玩](https://xxwl12122.github.io/ernie-cube-cursors/) | [下载 ZIP](https://github.com/xxwl12122/ernie-cube-cursors/releases/latest) |
+| 🐱 LongCat 娘 · 现代外套 | 柠黄电光 / 暗夜霓绿 | @甶丶 | [GitHub](https://github.com/xxwl12122/longcat-neko-cursors) | [在线试玩](https://xxwl12122.github.io/longcat-neko-cursors/) | [下载 ZIP](https://github.com/xxwl12122/longcat-neko-cursors/releases/latest) |
+| 🥖 Mistral 娘 · 法棍猫猫 | 炽橙法棍 / 奶油金猫 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/mistral-baguette-cursors) | [在线试玩](https://xxwl12122.github.io/mistral-baguette-cursors/) | [下载 ZIP](https://github.com/xxwl12122/mistral-baguette-cursors/releases/latest) |
 <!-- AI-CHAN-COLLECTION-END -->

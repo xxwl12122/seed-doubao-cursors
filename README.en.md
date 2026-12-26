@@ -75,9 +75,9 @@ Licensed under **[CC BY-NC-SA 4.0](./LICENSE)**. Non-commercial use only; attrib
 <!-- AI-CHAN-COLLECTION-START -->
 ---
 
-## 🌟 AI-Chan Cursor Collection (12 Characters)
+## 🌟 AI-Chan Cursor Collection (15 Characters)
 
-> All 12 packs include **all 17 Windows 11/10 cursor states**, **2 themes × 3 sizes (108 verified 4K `.cur`/`.ani` files each — 1,296 total)**, and **interactive GitHub Pages playgrounds**. Original character artists are credited individually; see each repo's `LICENSE` for exact scope.
+> All 15 packs include **all 17 Windows 11/10 cursor states**, **2 themes × 3 sizes (108 verified 4K `.cur`/`.ani` files each — 1,620 total)**, and **interactive GitHub Pages playgrounds**. Original character artists and license statuses are credited individually; see each repo's `LICENSE` for exact scope.
 
 | Character & Motif | Themes | Original Artist | GitHub | Playground | Release |
 | :--- | :--- | :---: | :---: | :---: | :---: |
@@ -93,4 +93,7 @@ Licensed under **[CC BY-NC-SA 4.0](./LICENSE)**. Non-commercial use only; attrib
 | 🦊 GLM-chan · Fennec Fox | Obsidian Fox / Ivory Frost | ZipZipPipe | [GitHub](https://github.com/xxwl12122/glm-fox-cursors) | [Try Online](https://xxwl12122.github.io/glm-fox-cursors/) | [Latest ZIP](https://github.com/xxwl12122/glm-fox-cursors/releases/latest) |
 | 〰️ MiniMax-chan · Soundwave Director | Coral Wave / Cyber Tech | @甶丶 | [GitHub](https://github.com/xxwl12122/minimax-wave-cursors) | [Try Online](https://xxwl12122.github.io/minimax-wave-cursors/) | [Latest ZIP](https://github.com/xxwl12122/minimax-wave-cursors/releases/latest) |
 | 🦉 Muse-chan · Snowy Owl | Snowy Cream / Nocturne Lantern | unknown | [GitHub](https://github.com/xxwl12122/muse-owl-cursors) | [Try Online](https://xxwl12122.github.io/muse-owl-cursors/) | [Latest ZIP](https://github.com/xxwl12122/muse-owl-cursors/releases/latest) |
+| 🧊 ERNIE-chan · Azure Cube | Azure Cube / Ivory Ribbon | ZipZipPipe | [GitHub](https://github.com/xxwl12122/ernie-cube-cursors) | [Try Online](https://xxwl12122.github.io/ernie-cube-cursors/) | [Latest ZIP](https://github.com/xxwl12122/ernie-cube-cursors/releases/latest) |
+| 🐱 LongCat-chan · Neon Neko | Citron Volt / Neon Tech | @甶丶 | [GitHub](https://github.com/xxwl12122/longcat-neko-cursors) | [Try Online](https://xxwl12122.github.io/longcat-neko-cursors/) | [Latest ZIP](https://github.com/xxwl12122/longcat-neko-cursors/releases/latest) |
+| 🥖 Mistral-chan · Baguette Cat | Ember Baguette / Cream Royale | ZipZipPipe | [GitHub](https://github.com/xxwl12122/mistral-baguette-cursors) | [Try Online](https://xxwl12122.github.io/mistral-baguette-cursors/) | [Latest ZIP](https://github.com/xxwl12122/mistral-baguette-cursors/releases/latest) |
 <!-- AI-CHAN-COLLECTION-END -->
