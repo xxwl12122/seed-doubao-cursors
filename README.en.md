@@ -23,6 +23,15 @@
 
 <br/>
 
+<!-- AI-CHAN-FAMILY-BANNER-START -->
+### 🌟 AI-Chan 15-Character Cursor Collection
+> Part of the **15-character AI-Chan 4K cursor collection (1,620 verified cursors)** · Browse the other 14 characters in the collection table below or on [GitHub Profile](https://github.com/xxwl12122)
+
+![AI-Chan 15-Character Cursor Collection](docs/family.png)
+<!-- AI-CHAN-FAMILY-BANNER-END -->
+
+<br/>
+
 ### 🫧 晴空青紫 Sky Cyan (Default)
 ![Sky Cyan 17-Cursor Overview](docs/preview_sheet.png)
 

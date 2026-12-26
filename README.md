@@ -23,6 +23,15 @@
 
 <br/>
 
+<!-- AI-CHAN-FAMILY-BANNER-START -->
+### 🌟 AI 娘鼠标指针 15 角色全家桶合集
+> 本仓库为 **15 角色 AI 娘 4K 鼠标指针全家桶（共 1,620 枚）** 之一 · 点击下方导航表或 [GitHub 主页](https://github.com/xxwl12122) 浏览其余 14 位角色
+
+![AI 娘鼠标指针 15 角色全家桶合集](docs/family.png)
+<!-- AI-CHAN-FAMILY-BANNER-END -->
+
+<br/>
+
 ### 🫧 晴空青紫（Sky Cyan · 经典默认）
 ![晴空青紫 17 全状态总览](docs/preview_sheet.png)
 
