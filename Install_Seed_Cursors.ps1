@@ -15,7 +15,7 @@ $ErrorActionPreference = "Stop"
 
 if (-not $Theme -and -not $Size -and -not $NoPrompt) {
     Write-Host ""
-    Write-Host "=== Seed Doubao Cursors v1.0.0 安装向导 ===" -ForegroundColor Cyan
+    Write-Host "=== Seed Doubao Cursors v1.2.1 安装向导 ===" -ForegroundColor Cyan
 
     Write-Host "第一步：请选择配色主题：" -ForegroundColor Yellow
     Write-Host "  [1] 晴空青紫 Cyan（晴空青蓝渐变 + 豆包圆环 + 四芒星芒，推荐）"

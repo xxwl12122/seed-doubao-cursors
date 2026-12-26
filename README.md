@@ -10,7 +10,7 @@
 
 <br/>
 
-[![在线试玩 Live Playground](https://img.shields.io/badge/🎮_在线试玩_Live_Playground-3888ff?style=for-the-badge)](https://xxwl12122.github.io/seed-doubao-cursors/)&nbsp;&nbsp;[![下载最新版本 v1.0.0](https://img.shields.io/badge/⬇_下载_v1.0.0_ZIP-6848dc?style=for-the-badge)](https://github.com/xxwl12122/seed-doubao-cursors/releases/latest)
+[![在线试玩 Live Playground](https://img.shields.io/badge/🎮_在线试玩_Live_Playground-3888ff?style=for-the-badge)](https://xxwl12122.github.io/seed-doubao-cursors/)&nbsp;&nbsp;[![下载最新版本 v1.2.1](https://img.shields.io/badge/⬇_下载_v1.2.1_ZIP-6848dc?style=for-the-badge)](https://github.com/xxwl12122/seed-doubao-cursors/releases/latest)
 
 <br/>
 
@@ -63,7 +63,7 @@
 
 ### 方式一：双击安装（推荐，免管理员权限）
 
-1. 前往 [**Releases**](https://github.com/xxwl12122/seed-doubao-cursors/releases/latest) 下载 `Seed-Doubao-Cursors-v1.0.0.zip` 并**完整解压**（附 `SHA256SUMS.txt`）。
+1. 前往 [**Releases**](https://github.com/xxwl12122/seed-doubao-cursors/releases/latest) 下载 `Seed-Doubao-Cursors-v1.2.1.zip` 并**完整解压**（附 `SHA256SUMS.txt`）。
 2. 双击 **`Install.bat`**，按中文向导选择配色、尺寸与主指针样式，**即时生效**。
 
 > 🔒 **安全提示**：首次双击网上下载的 `.bat` 可能会弹出 Windows SmartScreen 拦截，点击「**更多信息 → 仍要运行**」即可。
