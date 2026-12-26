@@ -93,6 +93,23 @@
     footer { margin-top: 46px; text-align: center; font-size: 13px; color: var(--muted); }
     footer a { color: var(--gold); text-decoration: none; }
     footer a:hover { text-decoration: underline; }
+    /* AI-CHAN-COLLECTION-CSS */
+    .family-nav { margin-top: 44px; padding: 20px 22px; border-radius: 18px; background: var(--card); border: 1px solid var(--border); box-shadow: var(--shadow); }
+    .family-nav h2 { margin: 0 0 14px; font-size: 17px; }
+    .family-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    @media (max-width: 1024px) { .family-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 680px) { .family-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 440px) { .family-grid { grid-template-columns: 1fr; } }
+    .fam-card { display: flex; flex-direction: column; gap: 6px; padding: 12px 13px; border-radius: 14px; background: var(--card-inner); border: 1px solid var(--border); text-decoration: none; color: var(--text); transition: transform 0.14s, border-color 0.14s; }
+    .fam-card:hover { transform: translateY(-2px); border-color: var(--fam-accent, var(--gold)); }
+    .fam-card.active { border-color: var(--fam-accent, var(--gold)); box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.14); }
+    .fam-head { display: flex; align-items: center; justify-content: space-between; font-size: 13.5px; font-weight: 700; gap: 4px; }
+    .fam-tag { font-size: 10px; font-weight: 700; padding: 1px 7px; border-radius: 99px; background: var(--fam-accent, var(--gold)); color: #161024; white-space: nowrap; }
+    .fam-sub { font-size: 11.5px; color: var(--muted); }
+    .fam-links { display: flex; gap: 8px; margin-top: 4px; font-size: 11px; }
+    .fam-links a { color: var(--gold); text-decoration: none; font-weight: 600; }
+    .fam-links a:hover { text-decoration: underline; }
+    /* AI-CHAN-COLLECTION-CSS-END */
   </style>
 </head>
 <body>
@@ -177,6 +194,26 @@
 
     <h2 id="gallery">🎨 全 18 枚指针图鉴 <span class="hint">（悬停预览真实指针，点击按钮一键复制 CSS <code>cursor</code> 代码）</span></h2>
     <div class="gallery" id="galleryGrid"></div>
+
+    <!-- AI-CHAN-COLLECTION-HTML-START -->
+    <section class="family-nav" aria-label="AI 娘指针 12 角色全家桶导航">
+      <h2>🌟 AI 娘指针 12 角色全家桶 <span class="hint">（同系列 12 套全 17 状态 4K 鼠标指针 · 共 1,296 枚 · 点击互相跳转）</span></h2>
+      <div class="family-grid">
+        <div class="fam-card" style="--fam-accent:#9b8cff"><div class="fam-head"><span>🐱 Gemini 娘</span></div><div class="fam-sub">深蓝星穹 / 粉白樱星</div><div class="fam-links"><a href="https://xxwl12122.github.io/gemini-neko-cursors/" target="_blank" rel="noopener">🎮 试玩</a><a href="https://github.com/xxwl12122/gemini-neko-cursors" target="_blank" rel="noopener">⭐ 仓库</a></div></div>
+        <div class="fam-card" style="--fam-accent:#4da8f0"><div class="fam-head"><span>🐳 DeepSeek 娘</span></div><div class="fam-sub">深海鲸蓝 / 浪花白蓝</div><div class="fam-links"><a href="https://xxwl12122.github.io/deepseek-whale-cursors/" target="_blank" rel="noopener">🎮 试玩</a><a href="https://github.com/xxwl12122/deepseek-whale-cursors" target="_blank" rel="noopener">⭐ 仓库</a></div></div>
+        <div class="fam-card" style="--fam-accent:#e0486c"><div class="fam-head"><span>🦇 Grok 娘</span></div><div class="fam-sub">黑金哥特 / 绯红月影</div><div class="fam-links"><a href="https://xxwl12122.github.io/grok-xai-cursors/" target="_blank" rel="noopener">🎮 试玩</a><a href="https://github.com/xxwl12122/grok-xai-cursors" target="_blank" rel="noopener">⭐ 仓库</a></div></div>
+        <div class="fam-card" style="--fam-accent:#b098f6"><div class="fam-head"><span>🐉 GPT 娘</span></div><div class="fam-sub">圣白龙晶 / 星雾紫晶</div><div class="fam-links"><a href="https://xxwl12122.github.io/gpt-dragon-cursors/" target="_blank" rel="noopener">🎮 试玩</a><a href="https://github.com/xxwl12122/gpt-dragon-cursors" target="_blank" rel="noopener">⭐ 仓库</a></div></div>
+        <div class="fam-card" style="--fam-accent:#eb8e42"><div class="fam-head"><span>🌼 Claude 娘</span></div><div class="fam-sub">暖橘金菊 / 奶杏书卷</div><div class="fam-links"><a href="https://xxwl12122.github.io/claude-sunburst-cursors/" target="_blank" rel="noopener">🎮 试玩</a><a href="https://github.com/xxwl12122/claude-sunburst-cursors" target="_blank" rel="noopener">⭐ 仓库</a></div></div>
+        <div class="fam-card" style="--fam-accent:#7670e8"><div class="fam-head"><span>🪭 通义千问娘 Qwen</span></div><div class="fam-sub">青花靛紫 / 月白青瓷</div><div class="fam-links"><a href="https://xxwl12122.github.io/qwen-fan-cursors/" target="_blank" rel="noopener">🎮 试玩</a><a href="https://github.com/xxwl12122/qwen-fan-cursors" target="_blank" rel="noopener">⭐ 仓库</a></div></div>
+        <div class="fam-card" style="--fam-accent:#ff7f24"><div class="fam-head"><span>🐰 MiMo 兔娘</span></div><div class="fam-sub">元气橙白 / 奶白黑结</div><div class="fam-links"><a href="https://xxwl12122.github.io/mimo-bunny-cursors/" target="_blank" rel="noopener">🎮 试玩</a><a href="https://github.com/xxwl12122/mimo-bunny-cursors" target="_blank" rel="noopener">⭐ 仓库</a></div></div>
+        <div class="fam-card active" style="--fam-accent:#3cc4ff"><div class="fam-head"><span>🫧 豆包 Seed 娘</span><span class="fam-tag">当前</span></div><div class="fam-sub">晴空青紫 / 星夜紫霓</div><div class="fam-links"><a href="https://xxwl12122.github.io/seed-doubao-cursors/" target="_blank" rel="noopener">🎮 试玩</a><a href="https://github.com/xxwl12122/seed-doubao-cursors" target="_blank" rel="noopener">⭐ 仓库</a></div></div>
+        <div class="fam-card" style="--fam-accent:#92a4ff"><div class="fam-head"><span>🌙 Kimi 娘</span></div><div class="fam-sub">暗夜月棱 / 银月白纱</div><div class="fam-links"><a href="https://xxwl12122.github.io/kimi-moonshot-cursors/" target="_blank" rel="noopener">🎮 试玩</a><a href="https://github.com/xxwl12122/kimi-moonshot-cursors" target="_blank" rel="noopener">⭐ 仓库</a></div></div>
+        <div class="fam-card" style="--fam-accent:#a8b4cc"><div class="fam-head"><span>🦊 智谱 GLM 娘</span></div><div class="fam-sub">墨狐银徽 / 霜白狐羽</div><div class="fam-links"><a href="https://xxwl12122.github.io/glm-fox-cursors/" target="_blank" rel="noopener">🎮 试玩</a><a href="https://github.com/xxwl12122/glm-fox-cursors" target="_blank" rel="noopener">⭐ 仓库</a></div></div>
+        <div class="fam-card" style="--fam-accent:#ff4f7a"><div class="fam-head"><span>〰️ MiniMax 娘</span></div><div class="fam-sub">莓红声波 / 机能暗黑</div><div class="fam-links"><a href="https://xxwl12122.github.io/minimax-wave-cursors/" target="_blank" rel="noopener">🎮 试玩</a><a href="https://github.com/xxwl12122/minimax-wave-cursors" target="_blank" rel="noopener">⭐ 仓库</a></div></div>
+        <div class="fam-card" style="--fam-accent:#f0ba58"><div class="fam-head"><span>🦉 Muse 娘</span></div><div class="fam-sub">奶白雪鸮 / 夜鸮灯影</div><div class="fam-links"><a href="https://xxwl12122.github.io/muse-owl-cursors/" target="_blank" rel="noopener">🎮 试玩</a><a href="https://github.com/xxwl12122/muse-owl-cursors" target="_blank" rel="noopener">⭐ 仓库</a></div></div>
+      </div>
+    </section>
+    <!-- AI-CHAN-COLLECTION-HTML-END -->
 
     <footer>
       Seed Doubao Cursors v1.0.0 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>（非商业二创）· Made with 🫧 for Windows 11 / 10<br/>

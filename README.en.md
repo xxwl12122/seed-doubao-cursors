@@ -71,3 +71,26 @@ This project is a **non-commercial derivative work**.
 - **Horizontal Reference Sheet ("Doubao Seed-chan")**: [lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets) (**CC BY-NC-SA 4.0**)
 
 Licensed under **[CC BY-NC-SA 4.0](./LICENSE)**. Non-commercial use only; attribution and ShareAlike required. Rights holders may open an [Issue](https://github.com/xxwl12122/seed-doubao-cursors/issues) for prompt removal.
+
+<!-- AI-CHAN-COLLECTION-START -->
+---
+
+## 🌟 AI-Chan Cursor Collection (12 Characters)
+
+> All 12 packs include **all 17 Windows 11/10 cursor states**, **2 themes × 3 sizes (108 verified 4K `.cur`/`.ani` files each — 1,296 total)**, and **interactive GitHub Pages playgrounds**. Original character artists are credited individually; see each repo's `LICENSE` for exact scope.
+
+| Character & Motif | Themes | Original Artist | GitHub | Playground | Release |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| 🐱 Gemini-chan · Starlight Catgirl | Starlight Navy / Sakura Pink | ZipZipPipe | [GitHub](https://github.com/xxwl12122/gemini-neko-cursors) | [Try Online](https://xxwl12122.github.io/gemini-neko-cursors/) | [Latest ZIP](https://github.com/xxwl12122/gemini-neko-cursors/releases/latest) |
+| 🐳 DeepSeek-chan · Whale Maid | Deep Ocean / Seafoam Pearl | ZipZipPipe | [GitHub](https://github.com/xxwl12122/deepseek-whale-cursors) | [Try Online](https://xxwl12122.github.io/deepseek-whale-cursors/) | [Latest ZIP](https://github.com/xxwl12122/deepseek-whale-cursors/releases/latest) |
+| 🦇 Grok-chan · Gothic Vampire | Gothic Gold / Crimson Moon | ZipZipPipe | [GitHub](https://github.com/xxwl12122/grok-xai-cursors) | [Try Online](https://xxwl12122.github.io/grok-xai-cursors/) | [Latest ZIP](https://github.com/xxwl12122/grok-xai-cursors/releases/latest) |
+| 🐉 GPT-chan · White Dragon | Sacred Pearl / Royal Amethyst | ZipZipPipe | [GitHub](https://github.com/xxwl12122/gpt-dragon-cursors) | [Try Online](https://xxwl12122.github.io/gpt-dragon-cursors/) | [Latest ZIP](https://github.com/xxwl12122/gpt-dragon-cursors/releases/latest) |
+| 🌼 Claude-chan · Amber Chrysanthemum | Amber / Cream Parchment | ZipZipPipe | [GitHub](https://github.com/xxwl12122/claude-sunburst-cursors) | [Try Online](https://xxwl12122.github.io/claude-sunburst-cursors/) | [Latest ZIP](https://github.com/xxwl12122/claude-sunburst-cursors/releases/latest) |
+| 🪭 Qwen-chan · Folding Fan | Indigo Fan / Porcelain Moon | ZipZipPipe | [GitHub](https://github.com/xxwl12122/qwen-fan-cursors) | [Try Online](https://xxwl12122.github.io/qwen-fan-cursors/) | [Latest ZIP](https://github.com/xxwl12122/qwen-fan-cursors/releases/latest) |
+| 🐰 MiMo-chan · Bunny Maid | Energetic Orange / Cream Bow | @Immyxxr | [GitHub](https://github.com/xxwl12122/mimo-bunny-cursors) | [Try Online](https://xxwl12122.github.io/mimo-bunny-cursors/) | [Latest ZIP](https://github.com/xxwl12122/mimo-bunny-cursors/releases/latest) |
+| **🫧 Seed-chan · Doubao Ring** ⭐ Current Repo | Sky Cyan / Neon Violet | ZipZipPipe | [GitHub](https://github.com/xxwl12122/seed-doubao-cursors) | [Try Online](https://xxwl12122.github.io/seed-doubao-cursors/) | [Latest ZIP](https://github.com/xxwl12122/seed-doubao-cursors/releases/latest) |
+| 🌙 Kimi-chan · Crescent Prism | Midnight Prism / Lunar Silver | ZipZipPipe | [GitHub](https://github.com/xxwl12122/kimi-moonshot-cursors) | [Try Online](https://xxwl12122.github.io/kimi-moonshot-cursors/) | [Latest ZIP](https://github.com/xxwl12122/kimi-moonshot-cursors/releases/latest) |
+| 🦊 GLM-chan · Fennec Fox | Obsidian Fox / Ivory Frost | ZipZipPipe | [GitHub](https://github.com/xxwl12122/glm-fox-cursors) | [Try Online](https://xxwl12122.github.io/glm-fox-cursors/) | [Latest ZIP](https://github.com/xxwl12122/glm-fox-cursors/releases/latest) |
+| 〰️ MiniMax-chan · Soundwave Director | Coral Wave / Cyber Tech | @甶丶 | [GitHub](https://github.com/xxwl12122/minimax-wave-cursors) | [Try Online](https://xxwl12122.github.io/minimax-wave-cursors/) | [Latest ZIP](https://github.com/xxwl12122/minimax-wave-cursors/releases/latest) |
+| 🦉 Muse-chan · Snowy Owl | Snowy Cream / Nocturne Lantern | unknown | [GitHub](https://github.com/xxwl12122/muse-owl-cursors) | [Try Online](https://xxwl12122.github.io/muse-owl-cursors/) | [Latest ZIP](https://github.com/xxwl12122/muse-owl-cursors/releases/latest) |
+<!-- AI-CHAN-COLLECTION-END -->

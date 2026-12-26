@@ -110,3 +110,26 @@ python build/verify_cursors.py
 - **参考设定图集出处（豆包 Seed 娘 · 横版完整设定图）**：[lmy414/ai-chan-sheets](https://github.com/lmy414/ai-chan-sheets)（补全部分采用 **CC BY-NC-SA 4.0** 协议）
 
 本仓库所有成品指针、脚本、网页试玩页、预览图与文档同样遵循 **[CC BY-NC-SA 4.0](./LICENSE)** 协议：禁止商业用途；转载或二次修改须保留署名并以相同协议共享。如原作者或权利方认为有不妥之处，请提 [Issue](https://github.com/xxwl12122/seed-doubao-cursors/issues) 立即删除。
+
+<!-- AI-CHAN-COLLECTION-START -->
+---
+
+## 🌟 AI 娘指针 12 角色全家桶导航
+
+> 全系列 12 套均适配 **Windows 11 / 10 全 17 状态**、**双配色 × 三尺寸（每套 108 个已校验 4K `.cur`/`.ani`，共 1,296 枚）** 与 **GitHub Pages 在线试玩**；各角色原始立绘作者单独标注，详情见各仓库 `LICENSE`。
+
+| 角色与主题 | 双配色方案 | 原设作者 | 仓库地址 | 在线试玩 | 下载 Release |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| 🐱 Gemini 娘 · 四角星猫耳 | 深蓝星穹 / 粉白樱星 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/gemini-neko-cursors) | [在线试玩](https://xxwl12122.github.io/gemini-neko-cursors/) | [下载 ZIP](https://github.com/xxwl12122/gemini-neko-cursors/releases/latest) |
+| 🐳 DeepSeek 娘 · 鲸鱼女仆 | 深海鲸蓝 / 浪花白蓝 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/deepseek-whale-cursors) | [在线试玩](https://xxwl12122.github.io/deepseek-whale-cursors/) | [下载 ZIP](https://github.com/xxwl12122/deepseek-whale-cursors/releases/latest) |
+| 🦇 Grok 娘 · 哥特吸血鬼 | 黑金哥特 / 绯红月影 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/grok-xai-cursors) | [在线试玩](https://xxwl12122.github.io/grok-xai-cursors/) | [下载 ZIP](https://github.com/xxwl12122/grok-xai-cursors/releases/latest) |
+| 🐉 GPT 娘 · 白龙娘 | 圣白龙晶 / 星雾紫晶 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/gpt-dragon-cursors) | [在线试玩](https://xxwl12122.github.io/gpt-dragon-cursors/) | [下载 ZIP](https://github.com/xxwl12122/gpt-dragon-cursors/releases/latest) |
+| 🌼 Claude 娘 · 橘发与菊花纹 | 暖橘金菊 / 奶杏书卷 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/claude-sunburst-cursors) | [在线试玩](https://xxwl12122.github.io/claude-sunburst-cursors/) | [下载 ZIP](https://github.com/xxwl12122/claude-sunburst-cursors/releases/latest) |
+| 🪭 通义千问娘 Qwen · 折扇 | 青花靛紫 / 月白青瓷 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/qwen-fan-cursors) | [在线试玩](https://xxwl12122.github.io/qwen-fan-cursors/) | [下载 ZIP](https://github.com/xxwl12122/qwen-fan-cursors/releases/latest) |
+| 🐰 MiMo 兔娘 · 女仆装 | 元气橙白 / 奶白黑结 | @Immyxxr | [GitHub](https://github.com/xxwl12122/mimo-bunny-cursors) | [在线试玩](https://xxwl12122.github.io/mimo-bunny-cursors/) | [下载 ZIP](https://github.com/xxwl12122/mimo-bunny-cursors/releases/latest) |
+| **🫧 豆包 Seed 娘 · 圆环星芒** ⭐ 当前仓库 | 晴空青紫 / 星夜紫霓 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/seed-doubao-cursors) | [在线试玩](https://xxwl12122.github.io/seed-doubao-cursors/) | [下载 ZIP](https://github.com/xxwl12122/seed-doubao-cursors/releases/latest) |
+| 🌙 Kimi 娘 · 新月三棱镜 | 暗夜月棱 / 银月白纱 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/kimi-moonshot-cursors) | [在线试玩](https://xxwl12122.github.io/kimi-moonshot-cursors/) | [下载 ZIP](https://github.com/xxwl12122/kimi-moonshot-cursors/releases/latest) |
+| 🦊 智谱 GLM 娘 · 阔耳狐娘 | 墨狐银徽 / 霜白狐羽 | ZipZipPipe | [GitHub](https://github.com/xxwl12122/glm-fox-cursors) | [在线试玩](https://xxwl12122.github.io/glm-fox-cursors/) | [下载 ZIP](https://github.com/xxwl12122/glm-fox-cursors/releases/latest) |
+| 〰️ MiniMax 娘 · 科幻导播 | 莓红声波 / 机能暗黑 | @甶丶 | [GitHub](https://github.com/xxwl12122/minimax-wave-cursors) | [在线试玩](https://xxwl12122.github.io/minimax-wave-cursors/) | [下载 ZIP](https://github.com/xxwl12122/minimax-wave-cursors/releases/latest) |
+| 🦉 Muse 娘 · 雪鸮居家形态 | 奶白雪鸮 / 夜鸮灯影 | 未标注 (unknown) | [GitHub](https://github.com/xxwl12122/muse-owl-cursors) | [在线试玩](https://xxwl12122.github.io/muse-owl-cursors/) | [下载 ZIP](https://github.com/xxwl12122/muse-owl-cursors/releases/latest) |
+<!-- AI-CHAN-COLLECTION-END -->
